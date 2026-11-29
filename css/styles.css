@@ -125,3 +125,12 @@ section,
 article p {
   margin: 0 0 1rem 0;
 }
+article + article {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.note {
+  font-style: italic;
+}
